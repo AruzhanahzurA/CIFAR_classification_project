@@ -2,7 +2,7 @@
 
 An advanced benchmarking and comparative analysis project evaluating classical machine learning pipelines (shallow learning) against custom convolutional neural networks (CNNs) and deep transfer learning paradigms (MobileNetV2). This project systematically demonstrates the relationship between visual task complexity, model architectural capacity, and hardware-dependent runtime trade-offs.
 
-Developed by [@AruzhanahzurA](https://github.com/AruzhanahzurA) and [@ajkemon](https://github.com/ajkemon).
+Developed by [@AruzhanahzurA](https://github.com/AruzhanahzurA) and [@Ajkemon](https://github.com/Ajkemon).
 
 ---
 
